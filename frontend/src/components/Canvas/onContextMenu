@@ -1,0 +1,10 @@
+<canvas
+  ref={canvasRef}
+  width={width}
+  height={height}
+  className="cursor-crosshair block"
+  onMouseDown={handleMouseDown}
+  onMouseMove={handleMouseMove}
+  onMouseUp={handleMouseUp}
+  onContextMenu={handleContextMenu}
+/>

@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lab-dark: #1A1A2E;
+  --color-lab-mid: #16213E;
+  --color-lab-blue: #0F3460;
+  --color-lab-accent: #E94560;
+  --font-family-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background-color: #1A1A2E;
+  color: white;
+  font-family: 'JetBrains Mono', monospace;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
